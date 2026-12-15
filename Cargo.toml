@@ -1,0 +1,18 @@
+[package]
+name = "ara919"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 919 Biologia Computacional — FASTA, GC, ORFs, tradução e alinhamento locais, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara919"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara919"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
