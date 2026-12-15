@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f7f3e8"/>
+<text x="40" y="44" font-family="monospace" font-size="21" fill="#173f3a">ARA 919 · Biologia Computacional</text>
+<text x="40" y="68" font-family="monospace" font-size="13" fill="#5a6b66">exemplo_alfa (sequência fictícia) · 54 pb · GC 42,6%</text>
+<text x="40" y="104" font-family="monospace" font-size="13" fill="#173f3a">composição de bases</text>
+<rect x="56.0" y="166.5" width="44" height="123.5" fill="#2e9e5b"/>
+<text x="78.0" y="158.5" font-family="monospace" font-size="13" text-anchor="middle" fill="#173f3a">14</text>
+<text x="78.0" y="312" font-family="monospace" font-size="15" text-anchor="middle" fill="#173f3a">A</text>
+<rect x="128.0" y="210.6" width="44" height="79.4" fill="#2b6cb0"/>
+<text x="150.0" y="202.6" font-family="monospace" font-size="13" text-anchor="middle" fill="#173f3a">9</text>
+<text x="150.0" y="312" font-family="monospace" font-size="15" text-anchor="middle" fill="#173f3a">C</text>
+<rect x="200.0" y="166.5" width="44" height="123.5" fill="#d69a1f"/>
+<text x="222.0" y="158.5" font-family="monospace" font-size="13" text-anchor="middle" fill="#173f3a">14</text>
+<text x="222.0" y="312" font-family="monospace" font-size="15" text-anchor="middle" fill="#173f3a">G</text>
+<rect x="272.0" y="140.0" width="44" height="150.0" fill="#c0392b"/>
+<text x="294.0" y="132.0" font-family="monospace" font-size="13" text-anchor="middle" fill="#173f3a">17</text>
+<text x="294.0" y="312" font-family="monospace" font-size="15" text-anchor="middle" fill="#173f3a">T</text>
+<line x1="40" y1="290" x2="356" y2="290" stroke="#173f3a" stroke-width="2"/>
+<text x="410" y="104" font-family="monospace" font-size="13" fill="#173f3a">GC% em janelas de 9 pb (passo 3)</text>
+<rect x="410" y="120" width="370" height="170" fill="#fffdf4" stroke="#cbbf9e"/>
+<line x1="410" y1="205" x2="780" y2="205" stroke="#cbbf9e" stroke-dasharray="5 4"/>
+<text x="416" y="200" font-family="monospace" font-size="10" fill="#5a6b66">50%</text>
+<polyline points="424.0,233.3 446.8,233.3 469.6,214.4 492.4,233.3 515.2,214.4 538.0,214.4 560.8,214.4 583.6,233.3 606.4,214.4 629.2,214.4 652.0,195.6 674.8,214.4 697.6,233.3 720.4,252.2 743.2,233.3 766.0,176.7" fill="none" stroke="#177e70" stroke-width="3"/>
+<circle cx="424.0" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="446.8" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="469.6" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="492.4" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="515.2" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="538.0" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="560.8" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="583.6" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="606.4" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="629.2" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="652.0" cy="195.6" r="3.5" fill="#173f3a"/>
+<circle cx="674.8" cy="214.4" r="3.5" fill="#173f3a"/>
+<circle cx="697.6" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="720.4" cy="252.2" r="3.5" fill="#173f3a"/>
+<circle cx="743.2" cy="233.3" r="3.5" fill="#173f3a"/>
+<circle cx="766.0" cy="176.7" r="3.5" fill="#173f3a"/>
+<text x="40" y="352" font-family="monospace" font-size="13" fill="#173f3a">mapa da fita e da ORF (quadro +1)</text>
+<rect x="40.0" y="368" width="740.0" height="26" fill="#e9e0c8" stroke="#cbbf9e"/>
+<rect x="81.1" y="368" width="616.7" height="26" fill="#177e70"/>
+<text x="389.4" y="386" font-family="monospace" font-size="12" text-anchor="middle" fill="#ffffff">ORF 4–48 · 45 nt · MAKGSDREFGHIGK*</text>
+<text x="40" y="416" font-family="monospace" font-size="11" fill="#5a6b66">1</text>
+<text x="780" y="416" font-family="monospace" font-size="11" text-anchor="end" fill="#5a6b66">54</text>
+<text x="40" y="442" font-family="monospace" font-size="11" fill="#5a6b66">gerado pelo próprio ara919 (comando grafico) · dados fictícios de demonstração · 100% local</text>
+</svg>
