@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara919
+          ./bin/ara919 demo
+          ./bin/ara919 analisar exemplo/exemplo.fasta
+          ./bin/ara919 traduzir ATGGCTAAATAA
+          ./bin/ara919 alinhar exemplo/exemplo.fasta exemplo/exemplo.fasta
+          ./bin/ara919 grafico /tmp/grafico-919.svg
+          diff assets/grafico.svg /tmp/grafico-919.svg
